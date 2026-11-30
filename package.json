@@ -20,14 +20,14 @@
     "format:check": "prettier --check ."
   },
   "dependencies": {
-    "@astrojs/markdown-remark": "^7.3.9",
+    "@astrojs/markdown-remark": "^7.3.10",
     "@astrojs/rss": "^4.0.19",
-    "@astrojs/sitemap": "^3.7.5",
+    "@astrojs/sitemap": "^3.7.6",
     "@tailwindcss/vite": "^4.3.5",
-    "astro": "^7.4.12",
-    "astro-expressive-code": "^0.44.3",
+    "astro": "^7.4.13",
+    "astro-expressive-code": "^0.44.4",
     "astro-pagefind": "^2.0.1",
-    "daisyui": "^5.8.1",
+    "daisyui": "^5.8.2",
     "markdown-it": "^15.0.3",
     "mdast-util-to-string": "^4.0.0",
     "reading-time": "^1.5.0",
@@ -48,6 +48,6 @@
     "prettier-plugin-astro": "^1.1.2",
     "prettier-plugin-tailwindcss": "^0.8.1",
     "typescript": "^6.0.3",
-    "vitest": "^5.1.0"
+    "vitest": "^5.1.1"
   }
 }
